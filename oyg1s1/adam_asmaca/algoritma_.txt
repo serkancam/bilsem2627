@@ -11,4 +11,4 @@
     6.5- eğer harf "soylenenlerde" varsa tekrar harf al(6.1- dön)
     6.6- eğer harf "soru" da varsa "bilinenler" e ekle yoksa hakkı 1 azalt
     6.7- harfi "soylenenler" e ekle
-    
+    6.8- "bilinenler" harf sayısı eşitse "soru" harf kümesi sayısına    

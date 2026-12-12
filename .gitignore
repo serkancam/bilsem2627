@@ -58,7 +58,6 @@ cover/
 *.pot
 *.pth
 *.pkl
-*.pdf
 *.pt
 
 # Django stuff:
