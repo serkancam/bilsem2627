@@ -98,8 +98,9 @@ Konu Anlatımı:
 #   - 2 özelliğini,
 #   - Yapabileceği 1 işi (eylemi)
 # print() kullanarak 3 satır halinde ekrana yazdır.
-
-
+print("Sınıf:Televizyon")
+print("Özellikler: ekran boyutu, çzöünürlük")
+print("Yapabildiği iş: kanal aramak")
 
 
 
@@ -115,7 +116,7 @@ Konu Anlatımı:
 
 # Bu uygulamaya geçtiğinde önceki uygulamanın çıktısını temizlemek için
 # aşağıdaki satırın başındaki # işaretini kaldır:
-# ekrani_temizle()
+ekrani_temizle()
 
 """
 BÖLÜM 2: "class" Anahtar Kelimesi ve İlk Nesnemiz
@@ -352,7 +353,11 @@ Ekranda Görülmesi Gereken Çıktı:
 # "Araba" sınıfını tanımla. __init__(self, marka, renk, hiz=0) metoduyla
 # marka, renk ve başlangıç hızını (varsayılan 0) özellik olarak sakla.
 
-
+class Araba:
+    def __init__(self,marka,renk,hiz=0):
+        self.marka=marka
+        self.renk=renk
+        self.hiz=hiz
 
 
 
@@ -360,6 +365,14 @@ Ekranda Görülmesi Gereken Çıktı:
 # Sınıfın içine "bilgileri_goster(self)" metodunu yaz. Bu metot print() ile:
 #   Marka: <marka> | Renk: <renk> | Hız: <hiz> km/s
 # bilgisini ekrana yazdırsın.
+class Araba:
+  def __init__(self,marka,renk,hiz=0):
+    self.marka=marka
+    self.renk=renk
+    self.hiz=hiz
+  def bilgileri_goster(self):
+     print(f"MArka:{self.marka} | Renk: {self.renk} | Hız:{self.hiz}")
+     
 
 
 
@@ -368,6 +381,15 @@ Ekranda Görülmesi Gereken Çıktı:
 # Görev 3:
 # Sınıfın içine "hizlan(self)" metodunu yaz. Bu metot self.hiz değerini
 # 20 artırsın ve print() ile "Hızlanıldı! Yeni hız:", self.hiz, "km/s" yazdırsın.
+class Araba:
+  def __init__(self,marka,renk,hiz=0):
+    self.marka=marka
+    self.renk=renk
+    self.hiz=hiz
+  def bilgileri_goster(self):
+     print(f"MArka:{self.marka} | Renk: {self.renk} | Hız:{self.hiz}")
+  def hizlan(self):
+     self.hiz=self.hiz+20
 
 
 

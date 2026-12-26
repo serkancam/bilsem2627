@@ -59,6 +59,7 @@ cover/
 *.pth
 *.pkl
 *.pt
+*.zip
 
 # Django stuff:
 *.log
